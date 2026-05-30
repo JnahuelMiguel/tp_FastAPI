@@ -1,0 +1,17 @@
+#entorno virtual
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+#Base de datos
+database.db
+*.db
+
+#archivos de config local
+.env
+alembic.ini
+
+#IDE
+.vscode/
+.idea/
